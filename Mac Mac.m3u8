@@ -1,0 +1,69 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=auto
+#EXTINF:-1  group-title="Now Premier 4K" tvg-logo=" ", monomax1
+http://macete.xyz:8080/play/live.php?mac=00:1A:79:AB:EC:E9&stream=115757&extension=m3u8   
+#EXTINF:-1  group-title="Now Premier 4K" tvg-logo=" ", max2(Eng)
+http://macete.xyz:8080/play/live.php?mac=00:1A:79:AB:EC:E9&stream=115758&extension=m3u8  
+#EXTINF:-1  group-title="Now Premier 4K" tvg-logo=" ", MonoMax2 TH
+http://macete.xyz:8080/play/live.php?mac=00:1A:79:AB:EC:E9&stream=115759&extension=m3u8  
+#EXTINF:-1  group-title="Now Premier 4K" tvg-logo=" ", MonoMax1
+http://macete.xyz:8080/play/live.php?mac=00:1A:79:AB:EC:E9&stream=813033&extension=m3u8 
+#EXTINF:-1  group-title="Now Premier 4K" tvg-logo=" ", MonoMax2
+http://macete.xyz:8080/play/live.php?mac=00:1A:79:AB:EC:E9&stream=813034&extension=m3u8  
+#EXTINF:-1  group-title="Now Premier 4K" tvg-logo=" ", Rock action (TH)
+http://macete.xyz:8080/play/live.php?mac=00:1A:79:AB:EC:E9&stream=562997&extension=m3u8 
+#EXTINF:-1  group-title="Now Premier 4K" tvg-logo=" ", True Sp2 (Th)
+http://macete.xyz:8080/play/live.php?mac=00:1A:79:AB:EC:E9&stream=115790&extension=m3u8 
+#EXTINF:-1  group-title="Now Premier 4K" tvg-logo=" ",  Tsp2 (Th)
+http://macete.xyz:8080/play/live.php?mac=00:1A:79:AB:EC:E9&stream=115534&extension=m3u8  
+#EXTINF:-1  group-title="Now Premier 4K" tvg-logo=" ", TSp2 (Th)
+http://macete.xyz:8080/play/live.php?mac=00:1A:79:AB:EC:E9&stream=115533&extension=m3u8  
+#EXTINF:-1  group-title="Now Premier 4K" tvg-logo=" ", TSp7 (Th)
+http://macete.xyz:8080/play/live.php?mac=00:1A:79:AB:EC:E9&stream=115798&extension=m3u8  
+#EXTINF:-1  group-title="Now Premier 4K" tvg-logo=" ",TSp7 (Th)
+http://macete.xyz:8080/play/live.php?mac=00:1A:79:AB:EC:E9&stream=115799&extension=m3u8   
+#EXTINF:-1  group-title="Now Premier 4K" tvg-logo=" ",TSPOTV2 (Th)
+http://macete.xyz:8080/play/live.php?mac=00:1A:79:AB:EC:E9&stream=115531&extension=m3u8   
+#EXTINF:-1  group-title="Now Premier 4K" tvg-logo=" ",TSp3 (Th)
+http://macete.xyz:8080/play/live.php?mac=00:1A:79:AB:EC:E9&stream=115537&extension=m3u8  
+#EXTINF:-1  group-title="Now Premier 4K" tvg-logo=" ",Bein1
+http://macete.xyz:8080/play/live.php?mac=00:1A:79:AB:EC:E9&stream=115807&extension=m3u8  
+#EXTINF:-1  group-title="Now Premier 4K" tvg-logo=" ",Bein2
+http://macete.xyz:8080/play/live.php?mac=00:1A:79:AB:EC:E9&stream=115809&extension=m3u8  
+
+#EXTINF:-1  group-title="Now Premier 4K" tvg-logo=" ",Thai film
+http://macete.xyz:8080/play/live.php?mac=00:1A:79:AB:EC:E9&stream=115416&extension=m3u8 
+#EXTINF:-1  group-title="Now Premier 4K" tvg-logo=" ",Thai film
+http://macete.xyz:8080/play/live.php?mac=00:1A:79:AB:EC:E9&stream=115417&extension=m3u8  
+#EXTINF:-1  group-title="Now Premier 4K" tvg-logo=" ",AStro supersport 4K
+http://macete.xyz:8080/play/live.php?mac=00:1A:79:AB:EC:E9&stream=1841537&extension=m3u8  
+#EXTINF:-1  group-title="Now Premier 4K" tvg-logo=" ",Astro HD
+http://macete.xyz:8080/play/live.php?mac=00:1A:79:AB:EC:E9&stream=1841538&extension=m3u8  
+#EXTINF:-1  group-title="Now Premier 4K" tvg-logo=" ",Astro2  4k
+http://macete.xyz:8080/play/live.php?mac=00:1A:79:AB:EC:E9&stream=1841539&extension=m3u8  
+#EXTINF:-1  group-title="Now Premier 4K" tvg-logo=" ",Astro2 hd
+http://macete.xyz:8080/play/live.php?mac=00:1A:79:AB:EC:E9&stream=1841540&extension=m3u8  
+#EXTINF:-1  group-title="Now Premier 4K" tvg-logo=" ",Astro3
+http://macete.xyz:8080/play/live.php?mac=00:1A:79:AB:EC:E9&stream=1841541&extension=m3u8  
+#EXTINF:-1  group-title="Now Premier 4K" tvg-logo=" ",Astro4
+http://macete.xyz:8080/play/live.php?mac=00:1A:79:AB:EC:E9&stream=1841542&extension=m3u8  
+#EXTINF:-1  group-title="Now Premier 4K" tvg-logo=" ",Astro Bein2
+http://macete.xyz:8080/play/live.php?mac=00:1A:79:AB:EC:E9&stream=1841553&extension=m3u8  
+#EXTINF:-1  group-title="Now Premier 4K" tvg-logo=" ",Astro Bein3
+http://macete.xyz:8080/play/live.php?mac=00:1A:79:AB:EC:E9&stream=1841554&extension=m3u8  
+#EXTINF:-1  group-title="Now Premier 4K" tvg-logo=" ",  Astro Bein1
+http://macete.xyz:8080/play/live.php?mac=00:1A:79:AB:EC:E9&stream=1841550&extension=m3u8
+
+
+
+
+#EXTINF:-1  group-title="Now Premier 4K" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch611_110_80", Now Premier 4K 1
+http://alpha-2ott.me:80/play/live.php?mac=A0:BB:3E:25:78:00&stream=1579367&extension=ts
+#EXTINF:-1  group-title="Now Premier 4K" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch611_110_80", Now Premier 4K 2
+http://alpha-2ott.me:80/play/live.php?mac=A0:BB:3E:01:6b:d9&stream=1579367&extension=ts
+#EXTINF:-1  group-title="Now Premier 4K" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch611_110_80", Now Premier 4K 3
+http://alpha-2ott.me:80/play/live.php?mac=A0:BB:3E:05:1e:88&stream=1579367&extension=ts
+
+
+
